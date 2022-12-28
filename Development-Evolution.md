@@ -149,3 +149,12 @@ function getUpdatedCheckForId(id: string, profile: Profile) {
 }
 ```
 </details>
+<details>
+  <summary>global.ts</summary>
+Removed unused function:
+
+```ts
+const wrapAndEscapeQuotes = (s: string, lineLength?: number) =>
+  escapeDoubleQuotes(wrap(s, lineLength)); // Escape backslashes and quotes, and wrap long lines
+```
+</details>
