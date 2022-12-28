@@ -137,3 +137,14 @@ function getExistingDescribeFromControl(control: Control): string {
 }
 ```
 </details>
+
+<details>
+  <summary>diffMarkdown.ts</summary>
+Removed unused function:
+```ts
+function getUpdatedCheckForId(id: string, profile: Profile) {
+  const foundControl = profile.controls.find((control) => control.id === id);
+  return _.get(foundControl?.descs, 'check') || 'Missing check';
+}
+```
+</details>
