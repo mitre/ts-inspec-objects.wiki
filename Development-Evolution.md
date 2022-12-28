@@ -1,4 +1,7 @@
-updates.ts
+<details>
+  <summary>updates.ts</summary>
+
+Option 1 (not implemented)
 ``` ts
 function getExistingDescribeFromControl(control: Control): string {
   // Algorithm: 
@@ -35,7 +38,7 @@ function getExistingDescribeFromControl(control: Control): string {
   }
 }
 ```
-The original process was:
+The original code
 ```ts
 function getExistingDescribeFromControl(control: Control): string {
   if (control.code) {
@@ -133,3 +136,4 @@ function getExistingDescribeFromControl(control: Control): string {
   }
 }
 ```
+</details>
