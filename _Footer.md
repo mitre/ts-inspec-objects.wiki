@@ -1,1 +1,1 @@
-WHATZ UP
+Typescript 🧾 objects 🎛️ for InSpec 🔎 profiles 📄
