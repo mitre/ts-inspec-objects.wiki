@@ -1,7 +1,80 @@
 <details>
   <summary>updates.ts</summary>
-
 Option 1 (not implemented)
+
+```
+export function getExistingDescribeFromControl1(control: Control): string {
+   // Algorithm:
+   //   Locate the start and end of the control string
+   //   Update the end of the control that contains information (if empty lines are at the end of the control)
+   //   loop: until the start index is changed (loop is done from the bottom up)
+   //     Clean testing array entry line (removes any non-print characters)
+   //     if: line starts with meta-information 'tag' or 'ref'
+   //       set start index to found location
+   //       break out of the loop
+   //     end
+   //   end
+   //   Remove any empty lines after the start index (in any)
+   //   Extract the describe block from the audit control given the start and end indices
+   // Assumptions: 
+   //  1 - The meta-information 'tag' or 'ref' precedes the describe block
+   // Pros: Solves the potential issue with option 1, as the lookup for the meta-information
+   //       'tag' or 'ref' is expected to the at the beginning of the line.
+   if (control.code) {
+     let existingDescribeBlock = ''
+     let indexStart = control.code.toLowerCase().indexOf('control')
+     let indexEnd = control.code.toLowerCase().trimEnd().lastIndexOf('end')
+     const auditControl = control.code.substring(indexStart, indexEnd).split('\n')
+ 
+     indexStart = 0
+     indexEnd = auditControl.length - 1
+     indexEnd = getIndexOfFirstLine(auditControl, indexEnd, '-')
+     let index = indexEnd
+ 
+     while (indexStart === 0) {
+      // Look back 2 lines - Original looked behind 1 line
+       const line = auditControl[index-1].toLowerCase().trim()
+       if (line.indexOf('ref ') === 0 || line.indexOf('tag ') === 0 || line.indexOf('desc ') === 0) {
+          console.log('LINE IS: ', line)
+          indexStart = index + 1
+       }
+       index--
+     }
+ 
+     indexStart = getIndexOfFirstLine(auditControl, indexStart, '+')
+     existingDescribeBlock = auditControl.slice(indexStart, indexEnd + 1).join('\n').toString()
+ 
+     return existingDescribeBlock
+   } else {
+     return ''
+   }
+ }
+```
+Option 1 supporting function
+
+```
+/*
+  Return first index found from given array that is not an empty entry (cell)
+*/
+function getIndexOfFirstLine(auditArray: string[], index: number, action: string): number {
+  let indexVal = index;
+  while (auditArray[indexVal] === '') {
+    switch (action) {
+      case '-':
+        indexVal--
+        break;
+      case '+':
+        indexVal++
+        break;
+    }
+  }
+
+  return indexVal
+}
+```
+
+Option 2 (not implemented)
+
 ``` ts
 function getExistingDescribeFromControl(control: Control): string {
   // Algorithm: 
