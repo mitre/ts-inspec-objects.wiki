@@ -1,0 +1,1 @@
+- Update the version number in the package.json file
