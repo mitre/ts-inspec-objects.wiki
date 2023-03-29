@@ -2,10 +2,25 @@
   <summary>updates.ts</summary>
 
 ## Current Algorithm
-The approach is to scan all lines, and collapsing test with the associate heading.
-Algorithm supports the following control headings:
+The approach is to scan all lines, and collapsing them with the associate header.
+Algorithm supports the following control headers:
 
   `control`, `title`, `desc`, `impact`, `tag`, and `ref`
+To be a valid Profile Control the `control` header must be the parent header, there is, all other headers are contained inside the control header:
+```ruby
+control 'control_name' do
+  title ...
+  desc`...
+  .
+  .
+  .
+  impact [value]
+  tag ...
+  .
+  .
+  .
+end
+```
 order is not important
 
 To collapse all content to the associated headers the algorithm utilizes a pair of stacks (i.e., `stack`, `rangeStack`) to keep 
