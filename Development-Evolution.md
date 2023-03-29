@@ -1,6 +1,10 @@
 <details>
   <summary>updates.ts</summary>
-Option 1 (not implemented)
+
+## Current Option Algorithm
+
+<details>
+  <summary>Option 1 (not implemented)</summary>
 
 ```
 export function getExistingDescribeFromControl1(control: Control): string {
@@ -50,6 +54,7 @@ export function getExistingDescribeFromControl1(control: Control): string {
    }
  }
 ```
+
 Option 1 supporting function
 
 ```
@@ -72,8 +77,9 @@ function getIndexOfFirstLine(auditArray: string[], index: number, action: string
   return indexVal
 }
 ```
-
-Option 2 (not implemented)
+</details>
+<details>
+  <summary>Option 2 (not implemented)</summary>
 
 ``` ts
 function getExistingDescribeFromControl(control: Control): string {
@@ -111,7 +117,11 @@ function getExistingDescribeFromControl(control: Control): string {
   }
 }
 ```
-The original code
+</details>
+
+<details>
+  <summary>The original code</summary>
+
 ```ts
 function getExistingDescribeFromControl(control: Control): string {
   if (control.code) {
@@ -210,7 +220,7 @@ function getExistingDescribeFromControl(control: Control): string {
 }
 ```
 </details>
-
+</details>
 <details>
   <summary>diffMarkdown.ts</summary>
 Removed unused function:
