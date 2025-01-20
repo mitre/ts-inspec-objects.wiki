@@ -11,7 +11,7 @@ _**Support utility for security automation**_
 ***
 # Table of Contents
 ## Common Instructions
-* [Home](https://github.com/mitre/saf/wiki)
+* [Home](https://github.com/mitre/ts-inspec-objects/wiki)
 * [How to create a release](https://github.com/mitre/ts-inspec-objects/wiki/How-to-Create-a-Release)
 ***
 ### Developers Corner
