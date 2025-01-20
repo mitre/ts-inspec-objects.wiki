@@ -12,7 +12,7 @@ _**Support utility for security automation**_
 # Table of Contents
 ## Common Instructions
 * [Home](https://github.com/mitre/saf/wiki)
-* [How to create a release](https://github.com/mitre/saf/wiki/How%E2%80%90to-Create-a-SAF-CLI-Release)
+* [How to create a release](https://github.com/mitre/ts-inspec-objects/wiki/How-to-Create-a-Release)
 ***
 ### Developers Corner
-* [SAF CLI Delta Process](https://github.com/mitre/saf/wiki/Delta)
+* [Development Evolution](https://github.com/mitre/ts-inspec-objects/wiki/Development-Evolution)
