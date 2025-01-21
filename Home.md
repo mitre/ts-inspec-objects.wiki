@@ -21,7 +21,7 @@ Additional functionality are provided, like mapping impact severities, update a 
       <td>
         <a href="https://github.com/mitre/ts-inspec-objects/wiki/How-to-Create-a-Release">How to create a SAF CLI release</a>
       </td>
-      <td>Documents the process for creating a ts-object release</td>
+      <td>Documents the process for creating a ts-inspec-objects release</td>
     </tr>
     <tr>
       <td colspan=2><strong>Developers Corner</strong></td>
